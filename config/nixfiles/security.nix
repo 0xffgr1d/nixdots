@@ -10,14 +10,6 @@
     enable = true;
     wrappedBinaries = {
 
-      surf = {
-        executable = "${pkgs.surf}/bin/surf";
-        profile = "${pkgs.firejail}/etc/firejail/surf.profile";
-        extraArgs = [
-          "--apparmor"
-        ];
-      };
-
       librewolf = {
         executable = "${pkgs.librewolf}/bin/librewolf";
         profile = "${pkgs.firejail}/etc/firejail/librewolf.profile";

@@ -32,9 +32,6 @@
     (st.overrideAttrs {
       src = ../st;
     })
-    (surf.overrideAttrs {
-      src = ../surf;
-    })
 
   ];
 

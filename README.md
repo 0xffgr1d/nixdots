@@ -7,11 +7,10 @@ This is my configuration for NixOS
 ```
 .
 ├── config
-│   ├── dmenu
-│   ├── dwm
+│   ├── dmenu    # Software Bar
+│   ├── dwm      # Window Manager
 │   ├── nixfiles # configs
-│   ├── st
-│   └── surf
+│   └── st       # TERMINAL
 ├── configuration.nix
 ├── flake.lock
 └── flake.nix
@@ -20,4 +19,3 @@ This is my configuration for NixOS
 - demnu (software menu)
 - dwm (window manager)
 - st (terminal)
-- surf (browser)
