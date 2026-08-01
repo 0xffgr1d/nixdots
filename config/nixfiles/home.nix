@@ -23,6 +23,7 @@
     mullvad-browser
     lolcat
     cowsay
+    gitui
     fastfetch
     # go
     cargo
