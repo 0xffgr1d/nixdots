@@ -25,6 +25,7 @@
     inetutils
     apparmor-utils
     apparmor-bin-utils
+    fasm
 
     (dmenu.overrideAttrs {
       src = ../dmenu;
