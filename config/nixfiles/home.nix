@@ -31,10 +31,10 @@
     # CYBER TOOLS
     ###########################
     # ghidra
-    # pwncat
+    pwncat
     # elfutils
     # aflplusplus
-    # burpsuite
+    burpsuite
     # steghide
     # feroxbuster
     # ffuf
@@ -42,7 +42,7 @@
     # hashcat
     # john
     # metasploit
-    # nmap
+    nmap
     # binwalk
     # samba
     # enum4linux
