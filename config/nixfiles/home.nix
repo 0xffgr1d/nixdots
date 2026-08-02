@@ -93,6 +93,7 @@
       x = "exit";
       see = "bat";
       ls = "lsd";
+      gt = "gitui";
     };
     envExtra = ''
       export GPG_TTY=$(tty)
