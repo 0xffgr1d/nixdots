@@ -24,6 +24,7 @@
     lolcat
     cowsay
     gitui
+    bashly
     fastfetch
     # go
     cargo
