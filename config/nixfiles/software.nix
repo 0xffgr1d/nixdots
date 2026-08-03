@@ -25,8 +25,9 @@
     inetutils
     apparmor-utils
     apparmor-bin-utils
-    fasm
+    nasm
     gcc-arm-embedded
+    libgcc
 
     (dmenu.overrideAttrs {
       src = ../dmenu;

@@ -34,8 +34,8 @@
     ###########################
     # ghidra
     pwncat
-    # elfutils
-    # aflplusplus
+    elfutils
+    aflplusplus
     burpsuite
     # steghide
     # feroxbuster
@@ -43,19 +43,19 @@
     # thc-hydra
     # hashcat
     # john
-    # metasploit
+    metasploit
     nmap
-    # binwalk
+    binwalk
     # samba
     # enum4linux
     # polenum
-    # exiftool
+    exiftool
     # sqlmap
     # subfinder
     # lftp
-    # rustscan
-    # nuclei
-    # pwninit
+    rustscan
+    nuclei
+    pwninit
   ];
   
   programs.git = {
@@ -94,6 +94,7 @@
       see = "bat";
       ls = "lsd";
       gt = "gitui";
+      lego = "clear; cowsay -f dragon \"Die if you leave\" | lolcatrm -rf ~/.cache ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp* ~/.xorg*; sudo shutdown -P now";
     };
     envExtra = ''
       export GPG_TTY=$(tty)

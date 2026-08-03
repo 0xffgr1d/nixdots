@@ -17,9 +17,10 @@
 
       # tofu
       vim-terraform
-      vim-terraform-completion
 
       # COMPLETION
+      nvim-lspconfig
+
       blink-cmp
       blink-indent
     ];
