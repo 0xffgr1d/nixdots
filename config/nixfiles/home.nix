@@ -32,7 +32,7 @@
     ###########################
     # CYBER TOOLS
     ###########################
-    # ghidra
+    ghidra
     pwncat
     elfutils
     aflplusplus
@@ -52,7 +52,7 @@
     exiftool
     # sqlmap
     # subfinder
-    # lftp
+    lftp
     rustscan
     nuclei
     pwninit

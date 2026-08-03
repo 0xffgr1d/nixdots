@@ -1,8 +1,10 @@
-# nixdots
+nixdots
+========
 
 This is my configuration for NixOS
 
-### Software
+software
+========
 
 ```
 .
@@ -19,3 +21,8 @@ This is my configuration for NixOS
 - demnu (software menu)
 - dwm (window manager)
 - st (terminal)
+
+how to start ghidra
+===================
+
+`_JAVA_AWT_WM_NONREPARENTING=1 ghidra`
