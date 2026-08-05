@@ -28,6 +28,8 @@
     nasm
     gcc-arm-embedded
     libgcc
+    gdb
+    qemu
 
     (dmenu.overrideAttrs {
       src = ../dmenu;
