@@ -26,8 +26,10 @@
     gitui
     bashly
     fastfetch
-    # go
+    go
     cargo
+    hugo
+    notesnook
 
     ###########################
     # CYBER TOOLS
@@ -94,7 +96,8 @@
       see = "bat";
       ls = "lsd";
       gt = "gitui";
-      lego = "clear; cowsay -f dragon \"Die if you leave\" | lolcatrm -rf ~/.cache ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp* ~/.xorg*; sudo shutdown -P now";
+      lerestart = "clear; cowsay -f dragon \"Cleaning the bathroom\" | lolcat ; rm -rf ~/.cache ~/.ansible ~/.librewolf ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp* ~/.xorg*";
+      lego = "clear; cowsay -f dragon \"Die if you leave\" | lolcat ; rm -rf ~/.cache ~/.ansible ~/.librewolf ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp* ~/.xorg*; sudo shutdown -P now";
     };
     envExtra = ''
       export GPG_TTY=$(tty)

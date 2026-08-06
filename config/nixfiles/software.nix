@@ -26,9 +26,6 @@
     apparmor-utils
     apparmor-bin-utils
     nasm
-    gcc-arm-embedded
-    libgcc
-    gdb
     qemu
 
     (dmenu.overrideAttrs {
