@@ -3,8 +3,6 @@
 REPOS="origin hub"
 
 main() {
-	git add . ; git commit
-
 	for repo in $REPOS; do
 		git push -u $repo dev
 		git push -u $repo main
