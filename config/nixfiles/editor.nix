@@ -8,19 +8,14 @@
     vimAlias = true;
     viAlias = true;
     plugins = with pkgs.vimPlugins; [
-      vim-nix
       syntastic
       vim-gitgutter
       fzf-lua
       markdown-preview-nvim
       vim-tmux-navigator
 
-      # tofu
-      vim-terraform
-
       # COMPLETION
-      nvim-lspconfig
-
+      mason-nvim
       blink-cmp
       blink-indent
     ];
@@ -32,6 +27,9 @@
 
       vim.keymap.set("n", "<leader><leader>", "<cmd>FzfLua files<CR>", { silent = true, desc = "FzfLua files" })
       vim.keymap.set("n", "<leader>q", "<cmd>q<CR>", { silent = true, desc = "Quit Neovim" })
+      vim.keymap.set("n", "<leader>bd", "<cmd>bd<CR>", { silent = true, desc = "Kill a buffer" })
+
+      require("mason").setup()
     '';
   };
   

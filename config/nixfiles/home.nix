@@ -30,6 +30,7 @@
     cargo
     hugo
     notesnook
+    gimp
 
     ###########################
     # CYBER TOOLS
@@ -96,7 +97,7 @@
       see = "bat";
       ls = "lsd";
       gt = "gitui";
-      lerestart = "clear; cowsay -f dragon \"Cleaning the bathroom\" | lolcat ; rm -rf ~/.cache ~/.ansible ~/.librewolf ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp* ~/.xorg*";
+      lerestart = "clear; cowsay -f dragon \"Cleaning the bathroom\" | lolcat ; rm -rf ~/.cache ~/.ansible ~/.librewolf ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp*";
       lego = "clear; cowsay -f dragon \"Die if you leave\" | lolcat ; rm -rf ~/.cache ~/.ansible ~/.librewolf ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp* ~/.xorg*; sudo shutdown -P now";
     };
     envExtra = ''
