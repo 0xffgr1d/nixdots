@@ -11,6 +11,9 @@
     clang
     clang-tools
     gnumake
+    gcc
+    cmake
+    pkg-config
     tealdeer
     xwallpaper
     lua
