@@ -32,6 +32,14 @@
     notesnook
     gimp
     xxd
+    vscodium
+
+    # editor tools
+
+    lua-language-server
+    nil
+    pyright
+    gopls
 
     ###########################
     # CYBER TOOLS
@@ -42,20 +50,20 @@
     aflplusplus
     burpsuite
     # steghide
-    # feroxbuster
-    # ffuf
-    # thc-hydra
-    # hashcat
-    # john
+    feroxbuster
+    ffuf
+    thc-hydra
+    hashcat
+    john
     metasploit
     nmap
     binwalk
     # samba
-    # enum4linux
-    # polenum
+    enum4linux
+    polenum
     exiftool
     # sqlmap
-    # subfinder
+    subfinder
     lftp
     rustscan
     nuclei

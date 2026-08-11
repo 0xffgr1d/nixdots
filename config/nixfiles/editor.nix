@@ -14,10 +14,8 @@
       markdown-preview-nvim
       vim-tmux-navigator
 
-      # COMPLETION
-      mason-nvim
-      blink-cmp
-      blink-indent
+      # lsp
+      nvim-lspconfig
     ];
     initLua = ''
       vim.g.mapleader = " "
@@ -29,7 +27,10 @@
       vim.keymap.set("n", "<leader>q", "<cmd>q<CR>", { silent = true, desc = "Quit Neovim" })
       vim.keymap.set("n", "<leader>bd", "<cmd>bd<CR>", { silent = true, desc = "Kill a buffer" })
 
-      require("mason").setup()
+      vim.lsp.enable("lua_ls")
+      vim.lsp.enable("nil_ls")
+      vim.lsp.enable("pyright")
+      vim.lsp.enable("gopls")
     '';
   };
   
