@@ -10,7 +10,6 @@
     ###########################
     # NORMAL TOOLS
     ###########################
-    ansible
     opentofu
     uv
     lsd
@@ -19,7 +18,6 @@
     ripgrep
     ddgr
     tea
-    nodejs_26
     mullvad-browser
     lolcat
     cowsay
@@ -33,6 +31,7 @@
     gimp
     xxd
     vscodium
+    claude-code
 
     # editor tools
 
@@ -109,6 +108,7 @@
       lerestart = "clear; cowsay -f dragon \"Cleaning the bathroom\" | lolcat ; rm -rf ~/.cache ~/.ansible ~/.librewolf ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp*";
       lego = "clear; cowsay -f dragon \"Die if you leave\" | lolcat ; rm -rf ~/.cache ~/.ansible ~/.librewolf ; history -c ; shred -u -n 9 -z -f -v ~/.zsh_history ~/.zcomp* ~/.xorg*; sudo shutdown -P now";
       rebuild_sys = "(printf '[*] Attempting Flake Update\n\n' ; cd ~/.nixdots/ && nix flake update && sudo nixos-rebuild switch --impure --flake .)";
+      mux = "tmux new -t SERVER";
     };
     envExtra = ''
       export GPG_TTY=$(tty)
